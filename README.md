@@ -96,41 +96,6 @@ My toolkit is constantly evolving, but here are the technologies I'm proficient 
 
 ---
 
-## 🏗️ Featured Projects
-
-Here are a few projects that highlight my skills and passion for building robust applications:
-
-<div align="center">
-
-### 🌟 [MERN Task Tracker](https://github.com/Hetsoni798/mern-task-tracker) <!-- TODO: Replace with actual project -->
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Hetsoni798&repo=mern-task-tracker&theme=tokyonight)](https://github.com/Hetsoni798/mern-task-tracker)
-
-**Tech Stack:** React • Node.js • Express.js • MongoDB • Redux
-**Status:** 🚧 In Development | ⭐ 7+ Stars | 🍴 2+ Forks
-*A responsive full-stack task management application featuring user authentication, real-time updates, and an intuitive UI. Built with the MERN stack to demonstrate CRUD operations and state management.*
-
----
-
-### 🔥 [Personal Portfolio V2](https://github.com/Hetsoni798/portfolio-site-v2) <!-- TODO: Replace with actual project -->
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Hetsoni798&repo=portfolio-site-v2&theme=tokyonight)](https://github.com/Hetsoni798/portfolio-site-v2)
-
-**Tech Stack:** Next.js • Tailwind CSS • Vercel
-**Status:** ✅ Complete | ⭐ 12+ Stars | 🍴 3+ Forks
-*My personal corner of the internet, showcasing my projects, skills, and professional journey. Designed for optimal performance and SEO, built with Next.js for a modern, server-rendered experience.*
-
----
-
-### ⚡ [Python Data Scraper & Analyzer](https://github.com/Hetsoni798/python-data-scraper) <!-- TODO: Replace with actual project -->
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Hetsoni798&repo=python-data-scraper&theme=tokyonight)](https://github.com/Hetsoni798/python-data-scraper)
-
-**Tech Stack:** Python • Beautiful Soup • Pandas • Matplotlib
-**Status:** ✅ Complete | ⭐ 9+ Stars | 🍴 1+ Forks
-*A robust Python script to scrape data from various web sources, process it using Pandas, and visualize key insights with Matplotlib. Useful for market research and data-driven decision making.*
-
-</div>
-
----
-
 ## 🎓 Certifications & Achievements
 <!-- TODO: Add your certifications, courses, achievements -->
 - 🏆 **React - The Complete Guide** (Udemy)
