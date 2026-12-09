@@ -19,7 +19,7 @@
 ## 🎯 Current Focus
 
 - 🔭 Working on: **Developing a full-stack e-commerce platform with a focus on microservices architecture** <!-- TODO: Add your current main project -->
-- 🌱 Learning: **Deep dive into Blockchain and Cloud Native patterns** <!-- TODO: Add what you're currently learning -->
+- <!--🌱 Learning: **Deep dive into Blockchain and Cloud Native patterns** <!-- TODO: Add what you're currently learning -->
 - 👯 Looking to collaborate on: **Innovative Open Source projects in web development or AI/ML**
 - 💬 Ask me about: **C,JavaScript, React, Node.js, RESTful APIs, Database Design** <!-- TODO: Add your areas of expertise -->
 
